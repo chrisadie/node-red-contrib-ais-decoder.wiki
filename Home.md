@@ -4,4 +4,4 @@ Welcome to the node-red-contrib-ais-decoder wiki! This wiki outlines the roadmap
 
 * [[Output specification|output-spec]]
 
-
+Note that this node can be found at the [NPM repository](https://www.npmjs.com/package/node-red-contrib-ais-decoder).
