@@ -1,4 +1,4 @@
-# Output Payload Specification
+# Output Specification
 
 __The [output-spec PDF document](https://github.com/chrisadie/node-red-contrib-ais-decoder/blob/master/output-spec.pdf) is currently definitive. It will eventually live here in the wiki. At the moment, it is still being wiki-find. Feel free to continue the process!__
 
