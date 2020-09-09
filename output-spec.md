@@ -6,3 +6,6 @@ This document describes the payload of the output messages from `node-red-contri
 
 * Not every message contains every member. The input AIS message type determines which object members may be present in the output. The table indicates which object members you might find in which AIS message types.
 * Certain members have a version ending in `_text`. This contains a textual interpretation of the numeric value. Thus, if `msg.payload.messageType` is 5, `msg.payload.messageType_text` will be “Static and Voyage Related Data”.
+
+All output node-red messages, where `msg.resultCode` is 0, will have `msg.payload` containing at least the following members:
+
