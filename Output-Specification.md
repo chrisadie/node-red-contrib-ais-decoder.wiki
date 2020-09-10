@@ -19,4 +19,4 @@ These wiki pages describes the node-red output messages from [node-red-contrib-a
 * [**`msg.payload.repeatIndicator`**](https://github.com/chrisadie/node-red-contrib-ais-decoder/wiki/msg.payload.repeatIndicator)
 * [**`msg.payload.senderMmsi`**](https://github.com/chrisadie/node-red-contrib-ais-decoder/wiki/msg.payload.senderMmsi)
 
-All payload members are documented under the relevant message type. See [[this table of message types|Message Types]].
+All payload members are documented under the relevant message type. See the list of [[Message Types]].
