@@ -14,9 +14,9 @@ These wiki pages describes the node-red output messages from [node-red-contrib-a
 
 **`msg.payload`**: Javascript object containing the decoded information. Present if `msg.resultCode` is 0. The payload contents differ depending on the type of the input AIS message; however every output message will contain at least the following values:
 
-* [**`msg.payload.talkerId`**](https://github.com/chrisadie/node-red-contrib-ais-decoder/wiki/msg.payload.talkerId)
-* [**`msg.payload.messageType`**](https://github.com/chrisadie/node-red-contrib-ais-decoder/wiki/msg.payload.messageType)
-* [**`msg.payload.repeatIndicator`**](https://github.com/chrisadie/node-red-contrib-ais-decoder/wiki/msg.payload.repeatIndicator)
-* [**`msg.payload.senderMmsi`**](https://github.com/chrisadie/node-red-contrib-ais-decoder/wiki/msg.payload.senderMmsi)
+* [`msg.payload.talkerId`](msg.payload.talkerId)
+* [`msg.payload.messageType`](msg.payload.messageType)
+* [`msg.payload.repeatIndicator`](msg.payload.repeatIndicator)
+* [`msg.payload.senderMmsi`](msg.payload.senderMmsi)
 
 All payload members are documented under the relevant message type. See the list of [[Message Types]].
