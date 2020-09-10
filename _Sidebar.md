@@ -1,6 +1,5 @@
-[[Home]]
-
-[[Output Specification]]
+- [[Home]]
+- [[Output Specification]]
 
 [[Message Types]]
 
