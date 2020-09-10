@@ -1,6 +1,4 @@
 - [[Home]]
 - [[Output Specification]]
-
-[[Message Types]]
-
-[[msg.payload]]
+- [[Message Types]]
+- [[msg.payload]]
