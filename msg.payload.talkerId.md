@@ -3,9 +3,9 @@
 |-|-|
 |**Name**|`msg.payload.talkerId`|
 |**Type**|String|
-|**Text version**|`msg.payload.talkerId_text`|
-|**Valid message types**| All messages|
-|**Always present**|Yes|
+|**Text&nbsp;version**|`msg.payload.talkerId_text`|
+|**Valid&nbsp;message&nbsp;types**| All messages|
+|**Always&nbsp;present**|Yes|
 |**Description**|Two-character code describing the nature of the entity which originated the message. See the table below.|
 
 
