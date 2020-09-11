@@ -1,6 +1,7 @@
 The following properties may be present in the output message.
 
 - [`msg.payload.altitude`](msg.payload.altitude)
+- [`msg.payload.assignedMode`](msg.payload.assignedMode)
 - [`msg.payload.baseTime`](msg.payload.baseTime)
 - [`msg.payload.binaryData`](msg.payload.binaryData)
 - [`msg.payload.callsign`](msg.payload.callsign)
@@ -20,9 +21,13 @@ The following properties may be present in the output message.
 - [`msg.payload.longitude`](msg.payload.longitude)
 - [`msg.payload.manoeuvre`](msg.payload.manoeuvre)
 - [`msg.payload.messageType`](msg.payload.messageType)
+- [`msg.payload.messageType24Part`](msg.payload.messageType24Part)
+- [`msg.payload.mothershipMmsi`](msg.payload.mothershipMmsi)
 - [`msg.payload.name`](msg.payload.name)
 - [`msg.payload.navAid`](msg.payload.navAid)
 - [`msg.payload.navigationStatus`](msg.payload.navigationStatus)
+- [`msg.payload.numberOfPersons`](msg.payload.numberOfPersons)
+- [`msg.payload.offPosition`](msg.payload.offPosition)
 - [`msg.payload.positionAccuracy`](msg.payload.positionAccuracy)
 - [`msg.payload.positioningSystemStatus`](msg.payload.positioningSystemStatus)
 - [`msg.payload.raim`](msg.payload.raim)
@@ -38,5 +43,9 @@ The following properties may be present in the output message.
 - [`msg.payload.trueHeading`](msg.payload.trueHeading)
 - [`msg.payload.turningDirection`](msg.payload.turningDirection)
 - [`msg.payload.turningRate`](msg.payload.turningRate)
+- [`msg.payload.unitModelCode`](msg.payload.unitModelCode)
+- [`msg.payload.unitSerialNumber`](msg.payload.unitSerialNumber)
+- [`msg.payload.vendorId`](msg.payload.vendorId)
 - [`msg.payload.version`](msg.payload.version)
+- [`msg.payload.virtualAid`](msg.payload.virtualAid)
 
