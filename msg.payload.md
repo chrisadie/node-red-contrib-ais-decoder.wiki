@@ -1,6 +1,6 @@
 The following properties may be present in the output message.
 
-In some cases, there will be an additional property giving a textual interpretation of the root property. For instance, there is a `msg.payload.messsageType_text` property which gives a textual representation, suitable for display, of the AIS message type.
+In some cases, there is an additional property, ending in `_text`, giving a textual interpretation of the root property. For instance, there is a `msg.payload.messsageType_text` property containing a textual representation, suitable for display, of the AIS message type.
 
 - [`msg.payload.altitude`](msg.payload.altitude)
 - [`msg.payload.assignedMode`](msg.payload.assignedMode)
