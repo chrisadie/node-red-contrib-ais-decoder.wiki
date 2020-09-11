@@ -2,4 +2,4 @@
 - [[Input Specification]]
 - [[Output Specification]]
 - [[Message Types]]
-- [[msg.payload]]
+- [[Payload Properties|msg.payload]]
