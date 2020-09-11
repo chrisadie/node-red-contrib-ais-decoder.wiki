@@ -1,5 +1,5 @@
 - [[Home]]
 - [[Input Specification]]
 - [[Output Specification]]
-- [[Message Types]]
+- [[AIS Message Types|Message Types]]
 - [[Payload Properties|msg.payload]]
