@@ -1,4 +1,5 @@
 - [[Home]]
+- [[Input Specification]]
 - [[Output Specification]]
 - [[Message Types]]
 - [[msg.payload]]
