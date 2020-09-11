@@ -1,9 +1,31 @@
-The following members may be present in the output message payload.
+The following information may be present in the output message payload.
 
-
+- [`msg.payload.callsign`](msg.payload.callsign)
+- [`msg.payload.courseOverGround`](msg.payload.courseOverGround)
+- [`msg.payload.destination`](msg.payload.destination)
+- [`msg.payload.dimensionToBow`](msg.payload.dimensionToBow)
+- [`msg.payload.dimensionToPort`](msg.payload.dimensionToPort)
+- [`msg.payload.dimensionToStarboard`](msg.payload.dimensionToStarboard)
+- [`msg.payload.dimensionToStern`](msg.payload.dimensionToStern)
+- [`msg.payload.fixType`](msg.payload.fixType)
+- [`msg.payload.latitude`](msg.payload.latitude)
+- [`msg.payload.longitude`](msg.payload.longitude)
+- [`msg.payload.manoeuvre`](msg.payload.manoeuvre)
 - [`msg.payload.messageType`](msg.payload.messageType)
+- [`msg.payload.name`](msg.payload.name)
 - [`msg.payload.navigationStatus`](msg.payload.navigationStatus)
+- [`msg.payload.positionAccuracy`](msg.payload.positionAccuracy)
+- [`msg.payload.positioningSystemStatus`](msg.payload.positioningSystemStatus)
+- [`msg.payload.raim`](msg.payload.raim)
 - [`msg.payload.repeatIndicator`](msg.payload.repeatIndicator)
 - [`msg.payload.senderMmsi`](msg.payload.senderMmsi)
+- [`msg.payload.shipId`](msg.payload.shipId)
+- [`msg.payload.shipType`](msg.payload.shipType)
+- [`msg.payload.speedOverGround`](msg.payload.speedOverGround)
 - [`msg.payload.talkerId`](msg.payload.talkerId)
+- [`msg.payload.timeStampSeconds`](msg.payload.timeStampSeconds)
+- [`msg.payload.trueHeading`](msg.payload.trueHeading)
+- [`msg.payload.turningDirection`](msg.payload.turningDirection)
+- [`msg.payload.turningRate`](msg.payload.turningRate)
+- [`msg.payload.version`](msg.payload.version)
 
