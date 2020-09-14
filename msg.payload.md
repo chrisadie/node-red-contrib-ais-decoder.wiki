@@ -22,6 +22,7 @@ In some cases, there is an additional property, ending in `_text`, giving a text
 - [`msg.payload.latitude`](msg.payload.latitude)
 - [`msg.payload.longitude`](msg.payload.longitude)
 - [`msg.payload.manoeuvre`](msg.payload.manoeuvre)
+- [`msg.payload.messageSubtype_text`](msg.payload.messageSubtype_text)
 - [`msg.payload.messageType`](msg.payload.messageType)
 - [`msg.payload.messageType24Part`](msg.payload.messageType24Part)
 - [`msg.payload.mothershipMmsi`](msg.payload.mothershipMmsi)
