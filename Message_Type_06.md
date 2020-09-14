@@ -1,7 +1,7 @@
 |||
 |-|-|
 |**Message type**|6|
-|**Description**|Binary Addressed message|
+|**Description**|Binary Addressed Message|
 |**Properties**|[[Ubiquitous properties]]|
 ||[[msg.payload.binaryData]]|
 ||[[msg.payload.designatedAreaCode]]|
