@@ -7,4 +7,4 @@
 |**Always present**|Yes|
 |**Description**|AIS message type. See the table below.|
 
-[[Table of message types|Message Types]]
+[[Table of AIS message types|AIS Message Types]]
