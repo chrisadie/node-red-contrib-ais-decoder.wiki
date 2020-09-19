@@ -8,10 +8,10 @@
 ||[[msg.payload.dimensionToPort]]|
 ||[[msg.payload.dimensionToStarboard]]|
 ||[[msg.payload.dimensionToStern]]|
-||[[msg.payload.draught]]|
-||[[msg.payload.fixType]]|
 ||[[msg.payload.messageType24Part]]|
 ||[[msg.payload.mothershipMmsi]]|
 ||[[msg.payload.name]]|
 ||[[msg.payload.shipType]]|
-||[[msg.payload.version]]|
+||[[msg.payload.vendorId]]|
+||[[msg.payload.unitModelCode]]|
+||[[msg.payload.unitSerialNumber]]|
