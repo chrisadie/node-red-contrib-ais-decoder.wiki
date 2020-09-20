@@ -1,0 +1,8 @@
+|||
+|-|-|
+|**Name**|`msg.payload.latitude`|
+|**Type**|Number|
+|**Text version**|Not available|
+|**Valid message types**|1 2 3 4 9 11 17 18 19 21|
+|**Always present**|No|
+|**Description**|Latitude in degrees. N is positive, S is negative.|
