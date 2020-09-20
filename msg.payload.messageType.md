@@ -1,7 +1,7 @@
 |||
 |-|-|
 |**Name**|`msg.payload.messageType`|
-|**Type**|Integer|
+|**Type**|Number (integer)|
 |**Text version**|`msg.payload.messageType_text`|
 |**Valid message types**|All messages|
 |**Always present**|Yes|
