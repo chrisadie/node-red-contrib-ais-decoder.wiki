@@ -1,7 +1,7 @@
 |||
 |-|-|
 |**Name**|`msg.payload.repeatIndicator`|
-|**Type**|Integer|
+|**Type**|Number (integer)|
 |**Text&nbsp;version**|Not available|
 |**Valid&nbsp;message&nbsp;types**|All messages|
 |**Always&nbsp;present**|Yes|
