@@ -2,7 +2,7 @@
 |-|-|
 |**Name**|`msg.payload.navigationStatus`|
 |**Type**|Number (integer)|
-|**Text version**|msg.payload.navigationStatus_text|
+|**Text version**|`msg.payload.navigationStatus_text`|
 |**Valid message types**|1 2 3|
 |**Always present**|No|
 |**Description**|Integer in the range 0 to 14 inclusive. See below for interpretation.|
