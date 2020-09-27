@@ -5,4 +5,4 @@
 |**Text version**|Not available|
 |**Valid message types**|5 24B|
 |**Always present**|Yes|
-|**Description**|Vessel callsign.|
+|**Description**|Vessel callsign|
