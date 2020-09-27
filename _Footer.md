@@ -1,1 +1,1 @@
-Copyright (C) Chris Adie 2020. Licensed under the [Apache 2.0](https://github.com/chrisadie/node-red-contrib-ais-decoder/blob/master/LICENSE) license.
+Copyright &copy; Chris Adie 2020. Licensed under the [Apache 2.0](https://github.com/chrisadie/node-red-contrib-ais-decoder/blob/master/LICENSE) license.
