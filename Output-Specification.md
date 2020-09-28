@@ -1,5 +1,3 @@
-__The [output-spec PDF document](https://github.com/chrisadie/node-red-contrib-ais-decoder/blob/master/output-spec.pdf) is currently definitive. The information therein will eventually live here in the wiki, which will then become definitive. At the moment, it is still being wiki-fied. Feel free to continue the process!__
-
 The node-red output messages from [node-red-contrib-ais-decoder](https://github.com/chrisadie/node-red-contrib-ais-decoder) contain the following properties:
 
 |Property|Type|Description|
