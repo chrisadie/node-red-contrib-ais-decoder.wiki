@@ -7,5 +7,5 @@
 ||[[msg.payload.fixType]]|
 ||[[msg.payload.latitude]]|
 ||[[msg.payload.longitude]]|
-||[[msg.payload.positionAccuracy]]|
+||[[msg.payload.positionAccurate]]|
 ||[[msg.payload.raim]]|
