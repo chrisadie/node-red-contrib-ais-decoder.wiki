@@ -6,3 +6,4 @@
 ||[[msg.payload.binaryData]]|
 ||[[msg.payload.designatedAreaCode]]|
 ||[[msg.payload.functionalId]]|
+||[[msg.payload.messageSubtype]]|
