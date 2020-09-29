@@ -8,7 +8,7 @@
 ||[[msg.payload.longitude]]|
 ||[[msg.payload.manoeuvre]]|
 ||[[msg.payload.navigationStatus]]|
-||[[msg.payload.positionAccuracy]]|
+||[[msg.payload.positionAccurate]]|
 ||[[msg.payload.positioningSystemStatus]]|
 ||[[msg.payload.raim]]|
 ||[[msg.payload.speedOverGround]]|
