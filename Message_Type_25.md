@@ -7,3 +7,4 @@
 ||[[msg.payload.designatedAreaCode]]|
 ||[[msg.payload.destinationMmsi]]|
 ||[[msg.payload.functionalId]]|
+||[[msg.payload.messageSubtype]]|
