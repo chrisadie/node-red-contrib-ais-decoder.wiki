@@ -30,7 +30,7 @@ In some cases, there is an additional property, ending in `_text`, giving a text
 - [`msg.payload.navigationStatus`](msg.payload.navigationStatus)
 - [`msg.payload.numberOfPersons`](msg.payload.numberOfPersons)
 - [`msg.payload.offPosition`](msg.payload.offPosition)
-- [`msg.payload.positionAccuracy`](msg.payload.positionAccuracy)
+- [`msg.payload.positionAccurate`](msg.payload.positionAccurate)
 - [`msg.payload.positioningSystemStatus`](msg.payload.positioningSystemStatus)
 - [`msg.payload.raim`](msg.payload.raim)
 - [`msg.payload.repeatIndicator`](msg.payload.repeatIndicator)
