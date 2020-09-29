@@ -8,7 +8,7 @@
 ||[[msg.payload.dimensionToPort]]|
 ||[[msg.payload.dimensionToStarboard]]|
 ||[[msg.payload.dimensionToStern]]|
-||[[msg.payload.messageType24Part]]|
+||[[msg.payload.messageSubtype]]|
 ||[[msg.payload.mothershipMmsi]]|
 ||[[msg.payload.name]]|
 ||[[msg.payload.shipType]]|
