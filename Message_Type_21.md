@@ -14,7 +14,7 @@
 ||[[msg.payload.name]]|
 ||[[msg.payload.navAid]]|
 ||[[msg.payload.offPosition]]|
-||[[msg.payload.positionAccuracy]]|
+||[[msg.payload.positionAccurate]]|
 ||[[msg.payload.positioningSystemStatus]]|
 ||[[msg.payload.timeStampSeconds]]|
 ||[[msg.payload.raim]]|
