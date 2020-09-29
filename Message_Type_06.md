@@ -6,6 +6,7 @@
 ||[[msg.payload.binaryData]]|
 ||[[msg.payload.designatedAreaCode]]|
 ||[[msg.payload.destinationMmsi]]|
+||[[msg.payload.messageSubtype]]|
 ||[[msg.payload.numberOfPersons]]|
 ||[[msg.payload.functionalId]]|
 ||[[msg.payload.retransmitted]]|
