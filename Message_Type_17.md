@@ -6,3 +6,4 @@
 ||[[msg.payload.binaryData]]|
 ||[[msg.payload.latitude]]|
 ||[[msg.payload.longitude]]|
+||[[msg.payload.dgnssCorrection]]|
