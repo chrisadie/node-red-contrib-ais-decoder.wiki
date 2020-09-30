@@ -4,5 +4,5 @@
 |**Type**|String|
 |**Text version**|Not available|
 |**Valid message types**|5 19 21 24A|
-|**Always present**|Yes|
+|**Always present**|No|
 |**Description**|Name of vessel or navigational aid|
