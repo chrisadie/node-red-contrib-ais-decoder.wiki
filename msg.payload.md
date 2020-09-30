@@ -11,6 +11,7 @@ In some cases, there is an additional property, ending in `_text`, giving a text
 - [`msg.payload.designatedAreaCode`](msg.payload.designatedAreaCode)
 - [`msg.payload.destination`](msg.payload.destination)
 - [`msg.payload.destinationMmsi`](msg.payload.destinationMmsi)
+- [`msg.payload.dgnssCorrection`](msg.payload.dgnssCorrection)
 - [`msg.payload.dimensionToBow`](msg.payload.dimensionToBow)
 - [`msg.payload.dimensionToPort`](msg.payload.dimensionToPort)
 - [`msg.payload.dimensionToStarboard`](msg.payload.dimensionToStarboard)
