@@ -4,5 +4,5 @@
 |**Type**|String|
 |**Text version**|Not available|
 |**Valid message types**|5 24B|
-|**Always present**|Yes|
+|**Always present**|No|
 |**Description**|Vessel callsign|
