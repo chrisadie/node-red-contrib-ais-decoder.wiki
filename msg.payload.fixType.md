@@ -4,7 +4,7 @@
 |**Type**|Number (integer)|
 |**Text version**|`msg.payload.fixType_text`|
 |**Valid message types**|4 5 11 19 21|
-|**Always present**|Yes|
+|**Always present**|No|
 |**Description**|Electronic position fixing device type. See the table below.|
 
 |Value|Meaning|
