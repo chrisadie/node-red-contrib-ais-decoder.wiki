@@ -5,6 +5,7 @@
 |**Properties**|[[Ubiquitous properties]]|
 ||[[msg.payload.altitude]]|
 ||[[msg.payload.courseOverGround]]|
+||[[msg.payload.dte]]|
 ||[[msg.payload.latitude]]|
 ||[[msg.payload.longitude]]|
 ||[[msg.payload.positionAccurate]]|
