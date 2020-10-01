@@ -8,6 +8,7 @@
 ||[[msg.payload.dimensionToPort]]|
 ||[[msg.payload.dimensionToStarboard]]|
 ||[[msg.payload.dimensionToStern]]|
+||[[msg.payload.dte]]|
 ||[[msg.payload.fixType]]|
 ||[[msg.payload.latitude]]|
 ||[[msg.payload.longitude]]|
