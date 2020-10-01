@@ -10,6 +10,7 @@
 ||[[msg.payload.dimensionToStarboard]]|
 ||[[msg.payload.dimensionToStern]]|
 ||[[msg.payload.draught]]|
+||[[msg.payload.dte]]|
 ||[[msg.payload.eta]]|
 ||[[msg.payload.fixType]]|
 ||[[msg.payload.name]]|
