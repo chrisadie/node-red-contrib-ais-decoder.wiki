@@ -17,6 +17,7 @@ In some cases, there is an additional property, ending in `_text`, giving a text
 - [`msg.payload.dimensionToStarboard`](msg.payload.dimensionToStarboard)
 - [`msg.payload.dimensionToStern`](msg.payload.dimensionToStern)
 - [`msg.payload.draught`](msg.payload.draught)
+- [`msg.payload.dte`](msg.payload.dte)
 - [`msg.payload.eta`](msg.payload.eta)
 - [`msg.payload.fixType`](msg.payload.fixType)
 - [`msg.payload.functionalId`](msg.payload.functionalId)
