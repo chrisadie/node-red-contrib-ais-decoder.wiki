@@ -8,3 +8,5 @@
 ||[[msg.payload.destinationMmsi]]|
 ||[[msg.payload.functionalId]]|
 ||[[msg.payload.messageSubtype]]|
+||[[msg.payload.textMessage]]|
+||[[msg.payload.textMessageSequenceNumber]]|
