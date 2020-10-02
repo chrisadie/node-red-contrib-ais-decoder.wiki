@@ -8,4 +8,5 @@
 ||[[msg.payload.latitude]]|
 ||[[msg.payload.longitude]]|
 ||[[msg.payload.positionAccurate]]|
+||[[msg.payload.radioStatus]]|
 ||[[msg.payload.raim]]|
