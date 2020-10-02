@@ -8,6 +8,7 @@
 ||[[msg.payload.longitude]]|
 ||[[msg.payload.positionAccurate]]|
 ||[[msg.payload.positioningSystemStatus]]|
+||[[msg.payload.radioStatus]]|
 ||[[msg.payload.raim]]|
 ||[[msg.payload.speedOverGround]]|
 ||[[msg.payload.timeStampSeconds]]|
