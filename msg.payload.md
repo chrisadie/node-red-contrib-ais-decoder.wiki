@@ -34,6 +34,7 @@ In some cases, there is an additional property, ending in `_text`, giving a text
 - [`msg.payload.offPosition`](msg.payload.offPosition)
 - [`msg.payload.positionAccurate`](msg.payload.positionAccurate)
 - [`msg.payload.positioningSystemStatus`](msg.payload.positioningSystemStatus)
+- [`msg.payload.radioStatus`](msg.payload.radioStatus)
 - [`msg.payload.raim`](msg.payload.raim)
 - [`msg.payload.repeatIndicator`](msg.payload.repeatIndicator)
 - [`msg.payload.retransmitted`](msg.payload.retransmitted)
