@@ -4,6 +4,7 @@
 |**Description**|Standard SAR Aircraft Position Report|
 |**Properties**|[[Ubiquitous properties]]|
 ||[[msg.payload.altitude]]|
+||[[msg.payload.assignedMode]]|
 ||[[msg.payload.courseOverGround]]|
 ||[[msg.payload.dte]]|
 ||[[msg.payload.latitude]]|
