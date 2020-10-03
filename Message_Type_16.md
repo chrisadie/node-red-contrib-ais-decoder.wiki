@@ -1,6 +1,6 @@
 |||
 |-|-|
-|**Message type**|10|
+|**Message type**|16|
 |**Description**|AssignmentMode Command|
 |**Properties**|[[Ubiquitous properties]]|
-||[[msg.payload.assignedMode]]|
+||Not yet implemented|
