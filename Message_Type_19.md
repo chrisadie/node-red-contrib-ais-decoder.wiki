@@ -3,6 +3,7 @@
 |**Message type**|19|
 |**Description**|Extended Class B Position Report|
 |**Properties**|[[Ubiquitous properties]]|
+||[[msg.payload.assignedMode]]|
 ||[[msg.payload.courseOverGround]]|
 ||[[msg.payload.dimensionToBow]]|
 ||[[msg.payload.dimensionToPort]]|
