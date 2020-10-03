@@ -5,4 +5,4 @@
 |**Text version**|Not available|
 |**Valid message types**|9 18 19 21|
 |**Always present**|Yes|
-|**Description**|Unknown|
+|**Description**|If true, assigned mode; if false, autonomous mode.|
