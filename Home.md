@@ -11,6 +11,4 @@ To better understand the meaning of the output information, consult these refere
 2. [AIVDM/AIVDO protocol decoding](https://gpsd.gitlab.io/gpsd/AIVDM.html) by Eric S. Raymond - full description of AIS message format
 3. [AIS Application Specific Messages archive](https://www.iala-aism.org/asm/)
 
-The wiki also hosts the [[Roadmap]] for the node. Feel free to pick up an item from the roadmap and have a go at implementing it!
-
 Note that this node can be found at the [NPM repository](https://www.npmjs.com/package/node-red-contrib-ais-decoder).
