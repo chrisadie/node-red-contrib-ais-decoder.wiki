@@ -2,4 +2,4 @@
 - [[Input Specification]]
 - [[Output Specification]]
 - [[Index of AIS Message Types|AIS Message Types]]
-- [[Index of Payload Properties|msg.payload]]
+- [[Index of Payload Properties|Payload Properties]]
