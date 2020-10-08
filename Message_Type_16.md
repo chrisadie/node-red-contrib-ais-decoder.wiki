@@ -3,4 +3,6 @@
 |**Message type**|16|
 |**Description**|AssignmentMode Command|
 |**Properties**|[[Ubiquitous properties]]|
-||Not yet implemented|
+||[[msg.payload.increment]]|
+||[[msg.payload.mmsi]]|
+||[[msg.payload.offset]]|
