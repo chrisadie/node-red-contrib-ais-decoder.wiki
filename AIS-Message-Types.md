@@ -1,3 +1,4 @@
+If a message type appears in red in the list below, it means that this message type is not yet decoded by the node. See [issue 15](https://github.com/chrisadie/node-red-contrib-ais-decoder/issues/15).
 
 |||
 |------------|-------|
