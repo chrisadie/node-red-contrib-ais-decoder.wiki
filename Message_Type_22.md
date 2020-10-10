@@ -14,4 +14,4 @@
 ||[[msg.payload.coverageWesternLimit]]|
 ||[[msg.payload.mmsi]]|
 ||[[msg.payload.txrxMode]]|
-||[[msg.payload.zonesize]]|
+||[[msg.payload.zoneSize]]|
