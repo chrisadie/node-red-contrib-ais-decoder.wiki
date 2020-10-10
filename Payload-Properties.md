@@ -52,6 +52,7 @@ In some cases, there is an additional property, ending in `_text`, giving a text
 - [`msg.payload.repeatIndicator`](msg.payload.repeatIndicator)
 - [`msg.payload.retransmitted`](msg.payload.retransmitted)
 - [`msg.payload.senderMmsi`](msg.payload.senderMmsi)
+- [`msg.payload.sentenceId`](msg.payload.sentenceId)
 - [`msg.payload.sequenceNumber`](msg.payload.sequenceNumber)
 - [`msg.payload.shipId`](msg.payload.shipId)
 - [`msg.payload.shipType`](msg.payload.shipType)
