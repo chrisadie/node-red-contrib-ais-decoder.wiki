@@ -68,5 +68,5 @@ In some cases, there is an additional property, ending in `_text`, giving a text
 - [`msg.payload.vendorId`](msg.payload.vendorId)
 - [`msg.payload.version`](msg.payload.version)
 - [`msg.payload.virtualAid`](msg.payload.virtualAid)
-- [`msg.payload.zonesize`](msg.payload.zonesize)
+- [`msg.payload.zoneSize`](msg.payload.zoneSize)
 
