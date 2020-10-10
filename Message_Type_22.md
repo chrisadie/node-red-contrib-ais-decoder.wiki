@@ -8,10 +8,10 @@
 ||[[msg.payload.channelB]]|
 ||[[msg.payload.channelBbw]]|
 ||[[msg.payload.highPower]]|
-||[[msg.payload.latitudeNE]]|
-||[[msg.payload.longitudeNE]]|
-||[[msg.payload.latitudeSW]]|
-||[[msg.payload.longitudeSW]]|
+||[[msg.payload.coverageEasternLimit]]|
+||[[msg.payload.coverageNorthernLimit]]|
+||[[msg.payload.coverageSouthernLimit]]|
+||[[msg.payload.coverageWesternLimit]]|
 ||[[msg.payload.mmsi]]|
 ||[[msg.payload.txrxMode]]|
 ||[[msg.payload.zonesize]]|
