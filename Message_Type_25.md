@@ -4,9 +4,9 @@
 |**Description**|Single Slot Binary Message|
 |**Properties**|[[Ubiquitous properties]]|
 ||[[msg.payload.binaryData]]|
-||[[msg.payload.designatedAreaCode]]|
+||[[msg.payload.designatedAreaCode]] (DAC)|
 ||[[msg.payload.destinationMmsi]]|
-||[[msg.payload.functionalId]]|
+||[[msg.payload.functionalId]] (FID)|
 ||[[msg.payload.messageSubtype]]|
 ||[[msg.payload.textMessage]]|
 ||[[msg.payload.textMessageSequenceNumber]]|
