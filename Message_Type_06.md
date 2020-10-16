@@ -4,11 +4,11 @@
 |**Description**|Binary Addressed Message|
 |**Properties**|[[Ubiquitous properties]]|
 ||[[msg.payload.binaryData]]|
-||[[msg.payload.designatedAreaCode]]|
+||[[msg.payload.designatedAreaCode]] (DAC)|
 ||[[msg.payload.destinationMmsi]]|
 ||[[msg.payload.messageSubtype]]|
 ||[[msg.payload.numberOfPersons]]|
-||[[msg.payload.functionalId]]|
+||[[msg.payload.functionalId]] (FID)|
 ||[[msg.payload.retransmitted]]|
 ||[[msg.payload.sequenceNumber]]|
 
