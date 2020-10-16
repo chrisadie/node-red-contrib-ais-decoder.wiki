@@ -4,6 +4,6 @@
 |**Description**|Binary Broadcast Message|
 |**Properties**|[[Ubiquitous properties]]|
 ||[[msg.payload.binaryData]]|
-||[[msg.payload.designatedAreaCode]]|
-||[[msg.payload.functionalId]]|
+||[[msg.payload.designatedAreaCode]] (DAC)|
+||[[msg.payload.functionalId]] (FID)|
 ||[[msg.payload.messageSubtype]]|
