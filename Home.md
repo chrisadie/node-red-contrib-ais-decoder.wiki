@@ -12,4 +12,4 @@ To better understand the meaning of the output information, consult these refere
 3. [AIS Application Specific Messages archive](https://www.iala-aism.org/asm/)
 4. [ITU-R M.1371-4](http://www.allaboutais.com/jdownloads/AIS%20standards%20documentation/itu-m.1371-4-201004.pdf)
 
-Note that this node can be found at the [NPM repository](https://www.npmjs.com/package/node-red-contrib-ais-decoder).
+Note that this node can be found at the [NPM repository](https://www.npmjs.com/package/node-red-contrib-ais-decoder) and in the [Node-red flows website](https://flows.nodered.org/node/node-red-contrib-ais-decoder).
