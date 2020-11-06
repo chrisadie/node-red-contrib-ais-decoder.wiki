@@ -2,6 +2,7 @@ The following properties are always present in every (successfully decoded) outp
 
 |Ubiquitous Properties|
 |-|
+|[[msg.payload.channel]]|
 |[[msg.payload.messageType]]|
 |[[msg.payload.repeatIndicator]]|
 |[[msg.payload.senderMmsi]]|
