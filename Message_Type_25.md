@@ -11,8 +11,7 @@
 
 The following subtypes of this message type are decoded.
 
-|DAC|FID|Meaning|
-|:-|:-|:-|
-|1|0|Text using 6-bit ASCII|
-|||[[msg.payload.textMessage]]|
-|||[[msg.payload.textMessageSequenceNumber]]|
+|DAC|FID|Meaning|Properties|
+|:-|:-|:-|:-
+|1|0|Text using 6-bit ASCII|[[msg.payload.textMessage]]|
+||||[[msg.payload.textMessageSequenceNumber]]|
