@@ -51,7 +51,7 @@ In some cases, there is an additional property, ending in `_text`, giving a text
 - [`msg.payload.radioStatus`](msg.payload.radioStatus)
 - [`msg.payload.raim`](msg.payload.raim)
 - [`msg.payload.repeatIndicator`](msg.payload.repeatIndicator)
-- [`msg.payload.requestedType`](msg.payload.retransmitted)
+- [`msg.payload.requestedType`](msg.payload.requestedType)
 - [`msg.payload.retransmitted`](msg.payload.retransmitted)
 - [`msg.payload.senderMmsi`](msg.payload.senderMmsi)
 - [`msg.payload.sentenceId`](msg.payload.sentenceId)
