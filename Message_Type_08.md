@@ -47,4 +47,13 @@ The following subtypes of this message type are decoded.
 |||||[[msg.payload.windSpeedAverage]]|
 |||||[[msg.payload.windSpeedGust]]|
 |1|16|Vessel traffic services target list|1.1.0|[[msg.payload.vtsTarget]]|
-
+|200|10|Inland ship voyage-related data|1.1.0|[[msg.payload.beamOfVessel]]|
+|||||[[msg.payload.courseAccurate]]|
+|||||[[msg.payload.draught]]|
+|||||[[msg.payload.europeanVesselIdentificationNumber]]|
+|||||[[msg.payload.hazardousCargo]]|
+|||||[[msg.payload.headingAccurate]]|
+|||||[[msg.payload.inlandVesselType]]|
+|||||[[msg.payload.lengthOfVessel]]|
+|||||[[msg.payload.loaded]]|
+|||||[[msg.payload.speedAccurate]]|
