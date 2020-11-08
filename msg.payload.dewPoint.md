@@ -1,0 +1,8 @@
+|||
+|-|-|
+|**Name**|`msg.payload.dewPoint`|
+|**Type**|Number|
+|**Text&nbsp;version**|Not available|
+|**Valid&nbsp;message&nbsp;types**|8 (DAC=1,FID=11)|
+|**Always&nbsp;present**|No|
+|**Description**|Vew point in &deg;C, resolution 0.1&deg;C.|
