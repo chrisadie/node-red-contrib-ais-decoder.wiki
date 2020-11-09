@@ -12,7 +12,7 @@ The following subtypes of this message type are decoded.
 
 |DAC|FID|Meaning|Implemented<br>in node version|Properties|
 |:-|:-|:-|:-|:-|
-|1|11|Meterological and hydrological data|1.1.0|[[msg.payload. airPressure]]|
+|1|11|Meterological and hydrological data|1.1.0|[[msg.payload.airPressure]]|
 |||||[[msg.payload.airPressureTrend]]|
 |||||[[msg.payload.currentDepth2]]|
 |||||[[msg.payload.currentDepth3]]|
