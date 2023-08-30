@@ -45,6 +45,7 @@ In some cases, there is an additional property, ending in `_text`, giving a text
 - [[msg.payload.europeanVesselIdentificationNumber]]
 - [[msg.payload.fixType]]
 - [[msg.payload.functionalId]]
+- [[msg.payload.gnss]]
 - [[msg.payload.hazardousCargo]]
 - [[msg.payload.headingAccurate]]
 - [[msg.payload.highPower]]
